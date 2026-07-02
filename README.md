@@ -8,7 +8,7 @@ At thinkbridge I run the AI workstream: rolling Claude out across the engineerin
 
 On the side I ship small, public, fully automated tools:
 
-**[govai-contracts](https://github.com/nandanhegde1/govai-contracts)** — a free, searchable index of U.S. federal AI/ML contract awards. Astro + TypeScript, fed from USAspending.gov and SAM.gov, statically generates per-award/agency/vendor/NAICS pages, and refreshes every 6 hours via a GitHub Actions cron that auto-commits the data. Live: govai-contracts.nandanhegde1096.workers.dev
+**[govai-contracts](https://github.com/nandanhegde1/govai-contracts)** — a free, searchable index of U.S. federal AI/ML contract awards. Astro + TypeScript, fed from USAspending.gov and SAM.gov, statically generates per-award/agency/vendor/NAICS pages, and refreshes every 6 hours via a GitHub Actions cron that auto-commits the data. It also ships **Ask GovAI**, a measured RAG over the dataset — BM25 retrieval → grounded, cited LLM synthesis with a refuse-to-invent guardrail and a reproducible eval (recall@8 = 69%). Live: govai-contracts.nandanhegde1096.workers.dev
 
 **[mcp-directory](https://github.com/nandanhegde1/mcp-directory)** — a searchable directory of public Model Context Protocol servers, auto-updated on a schedule.
 
